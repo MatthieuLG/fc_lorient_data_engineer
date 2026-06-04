@@ -46,7 +46,7 @@ fc_lorient_data_engineer/
 └── README.md
 
 ```
-powerBI_screen
+
 ---
 
 ## Quick Start
@@ -180,6 +180,7 @@ Configured in `src/config.py`. Currently includes:
 
 Adding a new location requires only a new entry in the `LOCATIONS` dict — no other code changes needed.
 Note: No .env file has been added to the project, as no API keys or secrets are currently required for the application to operate.
+
 ---
 
 ## Tests
