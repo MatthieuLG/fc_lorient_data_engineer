@@ -1,0 +1,162 @@
+{
+  "metadata": {
+    "generated_at_utc": "2026-06-04T19:02:24Z",
+    "locations": [
+      "lorient",
+      "paris"
+    ]
+  },
+  "summary": {
+    "total": 29,
+    "pass": 29,
+    "warning": 0,
+    "fail": 0
+  },
+  "checks": [
+    {
+      "check": "[Silver — lorient] Required columns present",
+      "status": "PASS",
+      "detail": "All 4 columns present."
+    },
+    {
+      "check": "[Silver — lorient] Datetime validity",
+      "status": "PASS",
+      "detail": "0 invalid datetime(s)."
+    },
+    {
+      "check": "[Silver — lorient] No duplicate timestamps",
+      "status": "PASS",
+      "detail": "0 duplicate(s) found."
+    },
+    {
+      "check": "[Silver — lorient] Numeric types",
+      "status": "PASS",
+      "detail": "All columns numeric."
+    },
+    {
+      "check": "[Silver — lorient] Temperature in [-30.0, 50.0]°C",
+      "status": "PASS",
+      "detail": "min=12.8°C, max=30.5°C, 0 out-of-range value(s)."
+    },
+    {
+      "check": "[Silver — lorient] Row count",
+      "status": "PASS",
+      "detail": "192 rows (expected 168–192)."
+    },
+    {
+      "check": "[Silver — lorient] Null rate — temperature_2m",
+      "status": "PASS",
+      "detail": "0.0% (0 / 192 rows)"
+    },
+    {
+      "check": "[Silver — lorient] Null rate — precipitation",
+      "status": "PASS",
+      "detail": "0.0% (0 / 192 rows)"
+    },
+    {
+      "check": "[Silver — lorient] Null rate — wind_speed_10m",
+      "status": "PASS",
+      "detail": "0.0% (0 / 192 rows)"
+    },
+    {
+      "check": "[Silver — lorient] No negative values — precipitation",
+      "status": "PASS",
+      "detail": "0 negative value(s)."
+    },
+    {
+      "check": "[Silver — lorient] No negative values — wind_speed_10m",
+      "status": "PASS",
+      "detail": "0 negative value(s)."
+    },
+    {
+      "check": "[Silver — paris] Required columns present",
+      "status": "PASS",
+      "detail": "All 4 columns present."
+    },
+    {
+      "check": "[Silver — paris] Datetime validity",
+      "status": "PASS",
+      "detail": "0 invalid datetime(s)."
+    },
+    {
+      "check": "[Silver — paris] No duplicate timestamps",
+      "status": "PASS",
+      "detail": "0 duplicate(s) found."
+    },
+    {
+      "check": "[Silver — paris] Numeric types",
+      "status": "PASS",
+      "detail": "All columns numeric."
+    },
+    {
+      "check": "[Silver — paris] Temperature in [-30.0, 50.0]°C",
+      "status": "PASS",
+      "detail": "min=14.2°C, max=34.5°C, 0 out-of-range value(s)."
+    },
+    {
+      "check": "[Silver — paris] Row count",
+      "status": "PASS",
+      "detail": "192 rows (expected 168–192)."
+    },
+    {
+      "check": "[Silver — paris] Null rate — temperature_2m",
+      "status": "PASS",
+      "detail": "0.0% (0 / 192 rows)"
+    },
+    {
+      "check": "[Silver — paris] Null rate — precipitation",
+      "status": "PASS",
+      "detail": "0.0% (0 / 192 rows)"
+    },
+    {
+      "check": "[Silver — paris] Null rate — wind_speed_10m",
+      "status": "PASS",
+      "detail": "0.0% (0 / 192 rows)"
+    },
+    {
+      "check": "[Silver — paris] No negative values — precipitation",
+      "status": "PASS",
+      "detail": "0 negative value(s)."
+    },
+    {
+      "check": "[Silver — paris] No negative values — wind_speed_10m",
+      "status": "PASS",
+      "detail": "0 negative value(s)."
+    },
+    {
+      "check": "[Gold] Required columns present",
+      "status": "PASS",
+      "detail": "All 12 columns present."
+    },
+    {
+      "check": "[Gold] Temperature in [-30.0, 50.0]°C",
+      "status": "PASS",
+      "detail": "min=15.7°C, max=28.1°C, 0 out-of-range value(s)."
+    },
+    {
+      "check": "[Gold] Daily completeness",
+      "status": "PASS",
+      "detail": "All days have ≥ 20 hourly records."
+    },
+    {
+      "check": "[Gold] All locations present",
+      "status": "PASS",
+      "detail": "All 2 location(s) present."
+    },
+    {
+      "check": "[Gold] No negative values — total_precipitation",
+      "status": "PASS",
+      "detail": "0 negative value(s)."
+    },
+    {
+      "check": "[Gold] No negative values — average_wind_speed",
+      "status": "PASS",
+      "detail": "0 negative value(s)."
+    },
+    {
+      "check": "[Lineage] Row count coherence",
+      "status": "PASS",
+      "detail": "Bronze={'lorient': 192, 'paris': 192}, Silver={'lorient': 192, 'paris': 192}, Gold=16 rows."
+    }
+  ]
+}
